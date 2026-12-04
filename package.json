@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-model-picker",
+  "name": "dsh-model-picker",
   "version": "0.2.1",
   "private": true,
   "type": "module",
