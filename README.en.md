@@ -1,6 +1,6 @@
 # dsh-model-picker
 
-简体中文 | English
+简体中文 | [English](README.md)
 
 Replaces the model picker window at the bottom-right of the DSH Web GUI composer: two-level provider/model navigation with a persistent search box, draft-first model selection with a reasoning-effort slider, confirmed by clicking outside; 6 built-in slider color themes switchable in the settings page.
 
