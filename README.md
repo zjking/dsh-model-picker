@@ -1,4 +1,4 @@
-# dsh-model-picker（@local/dsh-model-picker）
+# dsh-model-picker
 
 替换 DSH Web GUI 输入框右下角的模型选择窗口：服务方与模型两级导航、常驻搜索，选中模型后用滑动条调整思考强度，点击空白处确认；内置 6 套滑动条配色方案，可在设置页切换。
 
@@ -61,8 +61,8 @@ dsh-model-picker/
 
 ```
 安装: plugin_manager install_bundle target="Y:\AI_Project\DSH-Plugin\dsh-model-picker"
-更新: 先 remove_bundle "@local/dsh-model-picker" 再 install_bundle，然后刷新 GUI 页面
-卸载: plugin_manager remove_bundle target="@local/dsh-model-picker"
+更新: 先 remove_bundle "dsh-model-picker" 再 install_bundle，然后刷新 GUI 页面
+卸载: plugin_manager remove_bundle target="dsh-model-picker"
 ```
 
 安装后刷新 Web GUI（`http://127.0.0.1:51687`）即生效；桌面 App 内嵌页同样生效。
