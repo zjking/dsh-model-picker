@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-model-picker',
+  id: 'dsh-model-picker',
   factory(require) {
     const React = require('react');
     const reactDom = require('react-dom');
